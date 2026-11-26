@@ -44,6 +44,7 @@
       "sonic-pi"
       "super-productivity"
       "tablecruncher"
+      "unsloth"
       "utm"
       "vorssaint"
       "zen"
