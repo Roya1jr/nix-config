@@ -5,7 +5,7 @@
   home = {
     packages = with pkgs; [
       anydesk
-      ghostty
+      herdr-desktop
       itch
       vicinae
       zed-editor

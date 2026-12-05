@@ -27,7 +27,6 @@ with pkgs;
       pciutils
       tree
       television
-      zellij
 
       ###ZSH###
       zsh
