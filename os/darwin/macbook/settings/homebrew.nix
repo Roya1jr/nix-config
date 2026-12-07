@@ -33,6 +33,7 @@
       "herdr-app"
       "jdownloader"
       "knockknock"
+      "logseq"
       "lm-studio"
       "material-maker"
       "mochi"
