@@ -40,7 +40,6 @@
       "obsidian"
       "pixieditor"
       "raycast"
-      "rex-app"
       "rustdesk"
       "sonic-pi"
       "super-productivity"
