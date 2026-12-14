@@ -2,6 +2,7 @@
   pkgs,
   system,
   lib,
+  pkgs-stable,
   ...
 }:
 
@@ -39,7 +40,6 @@ with pkgs;
 
       ####Fourth###
       _4th
-      #gforth
       #############
 
       #####Haskel##
@@ -181,6 +181,11 @@ with pkgs;
       llvmPackages_21.clang
       llvmPackages_21.clang-tools
       ######
+
+      ####Fourth###
+      gforth
+      #############
+      
       ###Fortran###
       llvmPackages_21.flang
       #############

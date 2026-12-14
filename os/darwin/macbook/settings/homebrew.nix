@@ -59,6 +59,7 @@
          name = "desert-ant-labs/tap/desertant";
          trusted = true;
        }
+      "gforth"
       "odin"
       "ollama"
       "pi-coding-agent"
